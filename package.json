@@ -1,0 +1,29 @@
+{
+  "name": "ia5-unit-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "module.js",
+  "type": "module",
+  "scripts": {
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "jest": {
+    "transform": {}
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RunProgram/IA5-Unit-Tests.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RunProgram/IA5-Unit-Tests/issues"
+  },
+  "homepage": "https://github.com/RunProgram/IA5-Unit-Tests#readme",
+  "dependencies": {
+    "jest": "^30.3.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
